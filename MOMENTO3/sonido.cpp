@@ -9,8 +9,8 @@ Sonido::Sonido(QObject *parent)
       salida(nullptr)
 {
 
-    if (!QFile::exists(":/sonidos/MUSICAPRI.wav")) {
-        throw std::runtime_error("Falta el archivo MUSICAPRI.wav");
+    if (!QFile::exists(":/sonidos/MUSICA2.mpeg")) {
+        throw std::runtime_error("Falta el archivo MUSICA2.mpeg");
     }
     if (!QFile::exists(":/sonidos/golpe.wav") || !QFile::exists(":/sonidos/disparo.wav")) {
         throw std::runtime_error("Faltan los efectos de sonido");
@@ -19,7 +19,7 @@ Sonido::Sonido(QObject *parent)
     musica = new QMediaPlayer(this);
     salida = new QAudioOutput(this);
     musica->setAudioOutput(salida);
-    musica->setSource(QUrl("qrc:/sonidos/MUSICAPRI.wav"));
+    musica->setSource(QUrl("qrc:/sonidos/MUSICA2.mpeg"));
     musica->setLoops(QMediaPlayer::Infinite);
     salida->setVolume(0.4f);
 
