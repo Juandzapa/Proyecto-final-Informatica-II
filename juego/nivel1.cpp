@@ -1,7 +1,7 @@
 #include "nivel1.h"
 #include <QVector>
 
-Nivel1::Nivel1(QObject *parent) : Nivel(NORMAL, 35.0f, ":/sprites/fondo1.png", parent)
+Nivel1::Nivel1(QObject *parent) : Nivel(NORMAL, 15.0f, ":/sprites/fondo1.png", parent)
 {
     intervalo_generacion = dificultad.get_intervalo_obstaculos();
     espera = intervalo_generacion;
