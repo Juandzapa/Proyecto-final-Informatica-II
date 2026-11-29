@@ -1,0 +1,45 @@
+<RCC>
+    <qresource prefix="/">
+        <file>sonidos/MUSICA2.mpeg</file>
+        <file>sonidos/golpe.wav</file>
+        <file>sonidos/disparo.wav</file>
+        <file>sprites/bomba.png</file>
+        <file>sprites/cartel.png</file>
+        <file>sprites/dron_1.png</file>
+        <file>sprites/dron_2.png</file>
+        <file>sprites/farol.png</file>
+        <file>sprites/fondo1.png</file>
+        <file>sprites/fondo2.png</file>
+        <file>sprites/helicoptero_apuntar_1.png</file>
+        <file>sprites/helicoptero_apuntar_2.png</file>
+        <file>sprites/helicoptero_disparo_1.png</file>
+        <file>sprites/helicoptero_disparo_2.png</file>
+        <file>sprites/helicoptero_recarga_1.png</file>
+        <file>sprites/helicoptero_recarga_2.png</file>
+        <file>sprites/jugador_agachado_1.png</file>
+        <file>sprites/jugador_agachado_2.png</file>
+        <file>sprites/jugador_correr_1.png</file>
+        <file>sprites/jugador_correr_2.png</file>
+        <file>sprites/jugador_correr_3.png</file>
+        <file>sprites/jugador_correr_4.png</file>
+        <file>sprites/jugador_desliza_1.png</file>
+        <file>sprites/jugador_desliza_2.png</file>
+        <file>sprites/jugador_desliza_3.png</file>
+        <file>sprites/jugador_quieto_1.png</file>
+        <file>sprites/jugador_quieto_2.png</file>
+        <file>sprites/jugador_salto_1.png</file>
+        <file>sprites/jugador_salto_2.png</file>
+        <file>sprites/jugador_salto_3.png</file>
+        <file>sprites/jugador_salto_4.png</file>
+        <file>sprites/jugador_salto_5.png</file>
+        <file>sprites/menu_papa.png</file>
+        <file>sprites/meteoro.png</file>
+        <file>sprites/papa_caminar_1.png</file>
+        <file>sprites/papa_caminar_2.png</file>
+        <file>sprites/papa_caminar_3.png</file>
+        <file>sprites/pinchos.png</file>
+        <file>sprites/proyectil_1.png</file>
+        <file>sprites/proyectil_2.png</file>
+        <file>sprites/sabana.png</file>
+    </qresource>
+</RCC>
