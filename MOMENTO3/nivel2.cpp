@@ -2,7 +2,7 @@
 #include <QVector>
 
 Nivel2::Nivel2(NivelDificultad dif, QObject *parent)
-    : Nivel(dif, 40.0f, ":/sprites/fondo2.png", parent)
+    : Nivel(dif, 15.0f, ":/sprites/fondo2.png", parent)
 {
 
     vista_fija = true;
